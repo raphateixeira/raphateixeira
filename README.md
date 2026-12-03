@@ -36,8 +36,8 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 ### ⚡ Controle & eletrônica de potência
 
-- **[ConversoresPotencia](https://github.com/raphateixeira/ConversoresPotencia)** — conversor Buck, inversor trifásico e DFIG: simulação, firmware C2000 e ensaios
-- **[ControleDFIG](https://github.com/raphateixeira/ConversoresPotencia/tree/main/DFIG)** — controle de gerador de indução duplamente alimentado (aerogeradores)
+- **[InversorTrifasico](https://github.com/raphateixeira/InversorTrifasico)** — inversor trifásico: simulação, firmware C2000 e ensaios (carga RL e conexão à rede)
+- **[ConversoresCCCC](https://github.com/raphateixeira/ConversoresCCCC)** — conversores CC-CC (Buck, Boost, Buck-Boost): modelagem, identificação e controle
 - **[ControleCC2CC](https://github.com/raphateixeira/ControleCC2CC)** — IC em identificação e controle de conversores CC-CC (Buck, Boost, Buck-Boost)
 
 ### 🧪 Identificação de sistemas
