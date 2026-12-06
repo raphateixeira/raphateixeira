@@ -61,7 +61,7 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 ### 🎓 Orientações — Mestrado & TCC
 
-- **[IdentificacaoJusante](https://github.com/raphateixeira/IdentificacaoJusante)** — modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí
+- **[IdentificacaoJusante](https://linceufpa.github.io/Projetos/)** — modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí
 - **[MScOseias](https://github.com/raphateixeira/MScOseias)** — controle MPC-FSC de conversor VSC trifásico e gêmeo digital para laboratório virtual
 - **[MScRaphael](https://github.com/raphateixeira/Orientacoes/tree/main/DiagnosticoMalaria)** — dissertação de mestrado
 - **[TCC-PID-AlgoritmoGenetico](https://github.com/raphateixeira/Orientacoes/tree/main/PIDAlgoritmoGenetico)** — trabalho de conclusão de curso
