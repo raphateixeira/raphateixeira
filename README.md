@@ -36,8 +36,8 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 ### ⚡ Controle & eletrônica de potência
 
-- **[InversorTrifasico](https://github.com/raphateixeira/InversorTrifasico)** — inversor trifásico: simulação, firmware C2000 e ensaios (carga RL e conexão à rede)
-- **[ConversoresCCCC](https://github.com/raphateixeira/ConversoresCCCC)** — conversores CC-CC (Buck, Boost, Buck-Boost): modelagem, identificação e controle (inclui as ex-`ControleCC2CC` e `ControleBuckRST`)
+- **[InversorTrifasico](https://github.com/linceufpa/InversorTrifasico)** — inversor trifásico: simulação, firmware C2000 e ensaios (carga RL e conexão à rede)
+- **[ConversoresCCCC](https://github.com/linceufpa/ConversoresCCCC)** — conversores CC-CC (Buck, Boost, Buck-Boost): modelagem, identificação e controle (inclui as ex-`ControleCC2CC` e `ControleBuckRST`)
 
 ### 🧪 Identificação de sistemas
 
@@ -47,12 +47,12 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 - **[LabVirtual](https://github.com/raphateixeira/LabVirtual)** — laboratório virtual para modelagem e controle de sistemas dinâmicos
 - **[Projeto-Aeropendulo](https://github.com/raphateixeira/Projeto-Aeropendulo)** — projeto do aeropêndulo
-- **[FiltroSK](https://github.com/raphateixeira/ProjetosCCS/tree/main/FiltroSK)** — TCC: identificação e controle aplicados a filtro Sallen-Key (em ProjetosCCS)
+- **[FiltroSK](https://github.com/linceufpa/ProjetosCCS/tree/main/FiltroSK)** — TCC: identificação e controle aplicados a filtro Sallen-Key (em ProjetosCCS)
 - **[CircuitosCA](https://github.com/raphateixeira/Ensino/tree/main/CircuitosCA)** — notas de circuitos de corrente alternada
 
 ### 🩺 Diagnóstico inteligente de equipamentos
 
-- **[AnaliseDGA](https://github.com/raphateixeira/Orientacoes/tree/main/AnaliseDGA)** — sistema de diagnóstico inteligente de transformadores de potência (ANN, KNN, DUVAL), com o conjunto de dados de gases dissolvidos em óleo (DGA) usado no treinamento
+- **[AnaliseDGA](https://github.com/linceufpa/AnaliseDGA/tree/main/)** — sistema de diagnóstico inteligente de transformadores de potência (ANN, KNN, DUVAL), com o conjunto de dados de gases dissolvidos em óleo (DGA) usado no treinamento
 
 ### 🤖 Machine Learning, Deep Learning & leituras comentadas
 
@@ -63,8 +63,8 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 - **[IdentificacaoJusante](https://linceufpa.github.io/Projetos/)** — modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí
 - **[MScOseias](https://github.com/raphateixeira/MScOseias)** — controle MPC-FSC de conversor VSC trifásico e gêmeo digital para laboratório virtual
-- **[MScRaphael](https://github.com/raphateixeira/Orientacoes/tree/main/DiagnosticoMalaria)** — dissertação de mestrado
-- **[TCC-PID-AlgoritmoGenetico](https://github.com/raphateixeira/Orientacoes/tree/main/PIDAlgoritmoGenetico)** — trabalho de conclusão de curso
+- **[MScRaphael](https://github.com/linceufpa/DiagnosticoMalaria/tree/main/)** — dissertação de mestrado
+- **[TCC-PID-AlgoritmoGenetico](https://github.com/linceufpa/PIDAlgoritmoGenetico/tree/main/)** — trabalho de conclusão de curso
 
 ### 🧰 Templates & ferramentas
 
