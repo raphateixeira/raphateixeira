@@ -29,7 +29,9 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 |---|---|
 | [ControleClassico](https://github.com/raphateixeira/Ensino/tree/main/ControleClassico) | Sistemas de Controle I — controle clássico contínuo, função de transferência |
 | [ControleEstados](https://github.com/raphateixeira/Ensino/tree/main/ControleEstados) | Controle por espaço de estados |
-| [Controle Digital](https://raphateixeira.github.io/Notas/fundamentos/controle-digital/) | Sistemas de controle digital (Ogata, Aguirre) — tema em [Notas](https://github.com/raphateixeira/Notas) |
+| [Controle Digital](https://raphateixeira.github.io/ControleDigital/) | Sistemas de controle digital (Ogata, Aguirre) — repositório [ControleDigital](https://github.com/raphateixeira/ControleDigital) |
+| [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/) | Fundamentos de MPC: formulação de horizonte finito e simulação — repositório [ControleMPC](https://github.com/raphateixeira/ControleMPC) |
+| [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/) | Bode, Nyquist, Nichols, margens e sensibilidade — repositório [RespostaFrequencia](https://github.com/raphateixeira/RespostaFrequencia) |
 | [MetodosNumericos](https://github.com/raphateixeira/Ensino/tree/main/MetodosNumericos) | Fundamentos matemáticos e algoritmos numéricos |
 | [AlgebraLinear](https://github.com/raphateixeira/Ensino/tree/main/AlgebraLinear) | Álgebra Linear (UFPA) |
 | [TEControle](https://github.com/raphateixeira/Notas/tree/main/topicos-controle) | Tópicos Especiais em Controle e Aprendizagem de Máquina |
@@ -41,7 +43,7 @@ Professor na **Universidade Federal do Pará (UFPA)**, campus de Tucuruí, atuan
 
 ### 🧪 Identificação de sistemas
 
-- **[Identificação de Sistemas](https://raphateixeira.github.io/Notas/fundamentos/identificacao-sistemas/)** (em [Notas](https://github.com/raphateixeira/Notas)) — métodos de identificação de sistemas dinâmicos (ajuste de reta, PRBS, ARX, modelo LIT)
+- **[Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/)** (repositório [IdentificacaoSistemas](https://github.com/raphateixeira/IdentificacaoSistemas)) — métodos de identificação de sistemas dinâmicos (ajuste de reta, PRBS, ARX, modelo LIT)
 
 ### ⚙️ Protótipos, bancadas & laboratórios
 
